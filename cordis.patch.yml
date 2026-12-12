@@ -1,0 +1,3 @@
+- insert:
+    - id: composer-two-line
+      name: '@local/composer-two-line'

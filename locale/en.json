@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "输入框工具栏分两行",
+    "description": "让输入框下方的工具栏在宽度不够时换到第二行，模型名和各个 chip 的文字不再被省略号截断。",
+    "detail": "docs/DETAIL.md"
+  }
+}
