@@ -26,7 +26,7 @@
   },
   "plugins": [
     {
-      "name": "@local/composer-two-line",
+      "name": "dsh-composer-two-line",
       "title": {
         "zh": "输入框工具栏分两行",
         "en": "Composer toolbar on two lines"
@@ -54,7 +54,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/FrozenFish127/dsh-composer-two-line.git",
-            "commit": "536a5d3dad19d8c870dfdb8cd7ae7136c1cc575d"
+            "commit": "38324e930993f53a2e92f36d05d11eb91e2e66aa"
           },
           "engines": {
             "dsh": ">=0.2.0-0"
