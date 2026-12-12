@@ -1,7 +1,6 @@
 {
-  "name": "@local/composer-two-line",
+  "name": "dsh-composer-two-line",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
   "description": "让输入框下方的工具栏换成两行显示，chip 文字不再被截断。",
   "exports": {

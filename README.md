@@ -33,7 +33,7 @@ DSH 的 composer 工具栏本来就是一条 `flex-wrap: wrap` 的行：设计�
 2. 打开 DSH：**插件 → 添加插件 → 本地目录**，选择克隆下来的目录；或用 `plugin_manager` 的 `install_bundle` 指定该绝对路径。
 3. 刷新一次 GUI（或重启桌面应用），客户端模块才会加载。
 
-卸载：在插件列表里停用或移除 `@local/composer-two-line`，工具栏立即回到单行。
+卸载：在插件列表里停用或移除 `dsh-composer-two-line`，工具栏立即回到单行。
 
 ### 原理
 
@@ -78,7 +78,7 @@ This repository is a DSH bundle (its `package.json` declares `dsh.bundle.patch` 
 2. In DSH: **Plugins → Add plugin → local directory**, pick the cloned directory; or use `plugin_manager` `install_bundle` with its absolute path.
 3. Reload the GUI once (or restart the desktop app) so the client module loads.
 
-To uninstall, disable or remove `@local/composer-two-line` in the plugin list; the toolbar returns to a single line immediately.
+To uninstall, disable or remove `dsh-composer-two-line` in the plugin list; the toolbar returns to a single line immediately.
 
 ### How it works
 

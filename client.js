@@ -19,13 +19,13 @@ const STYLE_TEXT = `
 `;
 
 window.__ModuleLoader__.load({
-  id: '@local/composer-two-line',
+  id: 'dsh-composer-two-line',
   factory() {
     return {
       apply(ctx) {
         ctx.effect(() => {
           const style = document.createElement('style');
-          style.setAttribute('data-dsh-plugin', '@local/composer-two-line');
+          style.setAttribute('data-dsh-plugin', 'dsh-composer-two-line');
           style.textContent = STYLE_TEXT;
           document.head.appendChild(style);
           return () => style.remove();
