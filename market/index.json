@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "title": {
+    "zh": "composer-two-line 插件源",
+    "en": "composer-two-line plugin source"
+  },
+  "description": {
+    "zh": "输入框工具栏分两行显示的 DSH 插件索引。",
+    "en": "Plugin index for the composer toolbar two-line bundle."
+  },
+  "metadata": {
+    "categories": {
+      "interface": {
+        "title": { "zh": "界面", "en": "Interface" }
+      }
+    },
+    "labels": {
+      "layout": {
+        "title": { "zh": "布局", "en": "Layout" }
+      },
+      "css-only": {
+        "title": { "zh": "纯 CSS", "en": "CSS only" }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "@local/composer-two-line",
+      "title": {
+        "zh": "输入框工具栏分两行",
+        "en": "Composer toolbar on two lines"
+      },
+      "description": {
+        "zh": "让输入框下方的工具栏在宽度不够时换到第二行，模型名和各个 chip 的文字不再被省略号截断。",
+        "en": "Lets the toolbar under the composer wrap onto a second line so the model name and chip labels are no longer truncated."
+      },
+      "icon": "../icon.svg",
+      "author": "FrozenFish127",
+      "homepage": "https://github.com/FrozenFish127/dsh-composer-two-line",
+      "repository": {
+        "url": "https://github.com/FrozenFish127/dsh-composer-two-line"
+      },
+      "metadata": {
+        "category": "interface",
+        "keywords": ["composer", "toolbar", "layout", "css", "two-line"],
+        "labels": ["layout", "css-only"],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797096660,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/FrozenFish127/dsh-composer-two-line.git",
+            "commit": "536a5d3dad19d8c870dfdb8cd7ae7136c1cc575d"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-0"
+          }
+        }
+      ]
+    }
+  ]
+}
